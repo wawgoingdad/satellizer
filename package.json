@@ -3,7 +3,7 @@
   "description": "Token-based AngularJS Authentication",
   "version": "0.8.7",
   "scripts": {
-    "start": "node ./examples/server/node/server.js",
+    "start": "node init && node ./examples/server/node/server.js",
     "test": "karma start"
   },
   "homepage": "https://github.com/sahat/satellizer",
