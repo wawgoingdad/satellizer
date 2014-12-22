@@ -421,3 +421,4 @@ server.pid
 *.iml
 *.eml
 .cache
+config.bat
